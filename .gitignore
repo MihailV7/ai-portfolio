@@ -1,0 +1,18 @@
+# Портфолио содержит только явно подготовленные материалы.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.wav
+*.mp3
+*.mp4
+*.sqlite*
+recordings/
+transcripts/
+logs/
+models/
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
